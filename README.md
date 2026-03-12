@@ -1,5 +1,19 @@
-## Hi there 👋
+# Hi 👋 I'm Aleyna
 
+Computer Programming Student from Turkey.
+
+## Technologies I'm learning
+- HTML
+- CSS
+- JavaScript
+- C#
+- SQL
+
+## About Me
+I am a computer programming student interested in software development and backend technologies. I am currently improving my programming and database skills.
+
+## GitHub Projects
+You can check my projects below.
 <!--
 **evaleyn5/evaleyn5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
